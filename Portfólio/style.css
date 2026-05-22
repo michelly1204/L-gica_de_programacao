@@ -1,0 +1,156 @@
+:root {
+    --bg-fundo: #371d3b;       
+    --bg-secao: #4a284f;       
+    --cor-texto: #f8fafc;      
+    --cor-texto-sec: #e2e8f0;  
+    --cor-destaque: #FFD700;   /* Amarelo Ouro */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-fundo);
+    color: var(--cor-texto);
+}
+
+/* HEADER CENTRALIZADO */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 8%;
+    background-color: rgba(55, 29, 59, 0.95);
+    display: flex;
+    justify-content: center; /* Centraliza o conteúdo do cabeçalho */
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.navbar {
+    display: flex;
+    gap: 40px; /* Espaçamento igual entre os itens do menu */
+}
+
+.navbar a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--cor-destaque);
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+}
+
+.hero-content { flex: 1; }
+.hero h1 { font-size: 3.5rem; }
+.destaque { color: var(--cor-destaque); }
+.hero h3 { color: var(--cor-texto-sec); font-size: 1.8rem; margin-bottom: 20px; }
+
+/* FOTO DE PERFIL (Fim do quadradão) */
+.perfil-foto {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%; /* Foto circular para um visual moderno */
+    object-fit: cover;
+    border: 4px solid var(--cor-destaque);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+/* BOTÕES */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: var(--cor-destaque);
+    color: #1a0d1d;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-secundario {
+    background: transparent;
+    color: var(--cor-destaque);
+    border: 2px solid var(--cor-destaque);
+    margin-left: 10px;
+}
+
+/* GRID DE PROJETOS E CURSOS */
+section { padding: 100px 8%; }
+.titulo-secao { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+.titulo-secao span { color: var(--cor-destaque); }
+
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.projeto-card {
+    background: var(--bg-secao);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.projeto-card:hover { transform: translateY(-10px); }
+
+.projeto-img-container {
+    height: 220px;
+    overflow: hidden;
+}
+
+.projeto-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Evita que a imagem fique esticada */
+}
+
+.projeto-info { padding: 25px; }
+.projeto-info h3 { color: var(--cor-destaque); margin-bottom: 10px; }
+
+/* HABILIDADES */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skill-box {
+    background: var(--bg-secao);
+    padding: 15px 30px;
+    border-radius: 12px;
+    border-bottom: 3px solid var(--cor-destaque);
+}
+
+/* FOOTER */
+.contato { text-align: center; background: var(--bg-secao); padding: 60px 8%; }
+.redes-sociais { margin-top: 20px; }
+.redes-sociais a { color: var(--cor-destaque); margin: 0 10px; text-decoration: none; }
